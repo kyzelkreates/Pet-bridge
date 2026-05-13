@@ -1,0 +1,29 @@
+{
+  "PETBRIDGE_ADDONS": [
+    {
+      "id": "anticipatory_grief",
+      "name": "Anticipatory Grief: When the Loss is Coming",
+      "price": 97
+    },
+    {
+      "id": "guilt_deep_dive",
+      "name": "The Guilt Release Programme",
+      "price": 97
+    },
+    {
+      "id": "legacy_creator",
+      "name": "Legacy & Memorial Creation System",
+      "price": 97
+    },
+    {
+      "id": "another_pet",
+      "name": "The Next Pet: Healing Before You Open Your Heart Again",
+      "price": 97
+    },
+    {
+      "id": "grief_for_kids",
+      "name": "Helping Children Grieve Pet Loss",
+      "price": 97
+    }
+  ]
+}
